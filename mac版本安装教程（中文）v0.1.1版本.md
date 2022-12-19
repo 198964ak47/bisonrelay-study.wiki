@@ -34,6 +34,10 @@
 
 <img width="800" alt="image" src="https://user-images.githubusercontent.com/121010897/208416198-73857ccf-bb05-4075-9f1e-25be86926af5.png">
 
+## 8、设置用户名和昵称
 
+## 9、创建网络通道
+
+<img width="1440" alt="image" src="https://user-images.githubusercontent.com/121010897/208417221-f8681c72-9bc2-4a48-a8fa-56291f671d75.png">
 
 
