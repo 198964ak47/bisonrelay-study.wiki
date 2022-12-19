@@ -21,7 +21,7 @@
 
 <img width="800" alt="image" src="https://user-images.githubusercontent.com/121010897/208414824-5d7b56b8-c096-4086-a59e-bedbb6943cdb.png">
 
-## 5、设置网络节点，目前就一个可以直接跳过
+## 5、设置网络节点，目前就一个可以直接跳过（后面网络节点多了可能就可以选择了）
 
 <img width="800" alt="image" src="https://user-images.githubusercontent.com/121010897/208415484-67435df9-dea3-4f74-be4c-f5ba0d1fbeea.png">
 
