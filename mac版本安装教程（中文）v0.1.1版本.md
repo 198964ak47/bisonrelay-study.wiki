@@ -10,4 +10,30 @@
 
 ## 2、解压安装
 提示系统不兼容，所以系统要求macOS 11.3以上
+
 <img width="456" alt="image" src="https://user-images.githubusercontent.com/121010897/208389537-f89ba882-c8f6-4d9c-a212-faa3c7ddbadf.png">
+
+## 3、输入用户秘密
+
+<img width="800" alt="image" src="https://user-images.githubusercontent.com/121010897/208414383-e0053fca-1327-4a50-9581-49453bb021f4.png">
+
+## 4、记住种子密钥（这个是为了方便用户恢复钱包密码的）所以建议用小本本记录下来，注意保密
+
+<img width="800" alt="image" src="https://user-images.githubusercontent.com/121010897/208414824-5d7b56b8-c096-4086-a59e-bedbb6943cdb.png">
+
+## 5、设置网络节点，目前就一个可以直接跳过
+
+<img width="800" alt="image" src="https://user-images.githubusercontent.com/121010897/208415484-67435df9-dea3-4f74-be4c-f5ba0d1fbeea.png">
+
+## 6、同步网络
+如果你不是第一次使用钱包会很快；如果是第一次可能要等15-20分钟
+
+<img width="800" alt="image" src="https://user-images.githubusercontent.com/121010897/208415580-930ba1f0-5ee5-4b85-b49c-4ee8a105f690.png">
+
+## 7、给自己创建的钱包充值
+
+<img width="800" alt="image" src="https://user-images.githubusercontent.com/121010897/208416198-73857ccf-bb05-4075-9f1e-25be86926af5.png">
+
+
+
+
