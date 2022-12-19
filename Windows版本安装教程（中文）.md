@@ -1,6 +1,4 @@
-中文使用教程
 
-# 一、Windows安装示例
 ## 1、下载程序：
 下载地址：https://github.com/companyzero/bisonrelay/releases/tag/v0.1.1
 ![image](https://user-images.githubusercontent.com/121010897/208376046-18024e65-1219-4d2e-baa8-fb93539a2552.png)
